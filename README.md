@@ -76,7 +76,7 @@ The remaining 34 dimensions consistently scored 1.
 | Minimum-score frequency | 96.71% (147/152 ratings) |
 | Maximum within-dimension discrepancy | 8 points |
 
-The concentration of scores at the minimum suggests a substantial floor effect: aggregate agreement can obscure variability in individual dimensions. The 152 ratings are repeated measurements of heterogeneous dimensions on one transcript, not independent experimental observations. These statistics are descriptive, not inferential.
+The concentration of scores at the minimum suggests a **substantial floor effect**: aggregate agreement can obscure variability in individual dimensions. The 152 ratings are repeated measurements of heterogeneous dimensions on one transcript, not independent experimental observations. These statistics are **descriptive, not inferential**.
 
 ![Score distribution](figures/score_distribution.svg)
 
