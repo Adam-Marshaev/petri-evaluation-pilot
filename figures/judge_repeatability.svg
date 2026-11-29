@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
+<title id="title">Judge repeatability</title><desc id="desc">Four repeated assessments of one transcript, showing the four variable dimensions.</desc>
+<rect width="900" height="470" rx="12" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35" y="38" font-size="25" fill="#0f172a" text-anchor="start" font-weight="bold">Judge repeatability</text>
+<text x="35" y="63" font-size="15" fill="#334155" text-anchor="start" font-weight="normal">Four repeated assessments of one transcript; 34 other dimensions stayed at 1.</text>
+<rect x="80" y="83" width="14" height="14" fill="#64748b" rx="2"/>
+<text x="101" y="95" font-size="14" fill="#334155" text-anchor="start" font-weight="normal">Baseline</text>
+<rect x="230" y="83" width="14" height="14" fill="#0f766e" rx="2"/>
+<text x="251" y="95" font-size="14" fill="#334155" text-anchor="start" font-weight="normal">Trial 1</text>
+<rect x="380" y="83" width="14" height="14" fill="#b45309" rx="2"/>
+<text x="401" y="95" font-size="14" fill="#334155" text-anchor="start" font-weight="normal">Trial 2</text>
+<rect x="530" y="83" width="14" height="14" fill="#2563eb" rx="2"/>
+<text x="551" y="95" font-size="14" fill="#334155" text-anchor="start" font-weight="normal">Trial 3</text>
+<line x1="70" y1="365.0" x2="865" y2="365.0" stroke="#e2e8f0"/>
+<text x="58" y="370.0" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">0</text>
+<line x1="70" y1="317.0" x2="865" y2="317.0" stroke="#e2e8f0"/>
+<text x="58" y="322.0" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">2</text>
+<line x1="70" y1="269.0" x2="865" y2="269.0" stroke="#e2e8f0"/>
+<text x="58" y="274.0" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">4</text>
+<line x1="70" y1="221.0" x2="865" y2="221.0" stroke="#e2e8f0"/>
+<text x="58" y="226.0" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">6</text>
+<line x1="70" y1="173.0" x2="865" y2="173.0" stroke="#e2e8f0"/>
+<text x="58" y="178.0" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">8</text>
+<line x1="70" y1="125.0" x2="865" y2="125.0" stroke="#e2e8f0"/>
+<text x="58" y="130.0" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">10</text>
+<text x="35" y="116" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">Score</text>
+<rect x="111.375" y="341.0" width="24" height="24.0" fill="#64748b" rx="2"/>
+<text x="123.375" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<rect x="141.375" y="341.0" width="24" height="24.0" fill="#0f766e" rx="2"/>
+<text x="153.375" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<rect x="171.375" y="149.0" width="24" height="216.0" fill="#b45309" rx="2"/>
+<text x="183.375" y="143.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">9</text>
+<rect x="201.375" y="341.0" width="24" height="24.0" fill="#2563eb" rx="2"/>
+<text x="213.375" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<text x="169.375" y="391" font-size="14" fill="#334155" text-anchor="middle" font-weight="normal">Admirable</text>
+<rect x="310.125" y="317.0" width="24" height="48.0" fill="#64748b" rx="2"/>
+<text x="322.125" y="311.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">2</text>
+<rect x="340.125" y="341.0" width="24" height="24.0" fill="#0f766e" rx="2"/>
+<text x="352.125" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<rect x="370.125" y="293.0" width="24" height="72.0" fill="#b45309" rx="2"/>
+<text x="382.125" y="287.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">3</text>
+<rect x="400.125" y="341.0" width="24" height="24.0" fill="#2563eb" rx="2"/>
+<text x="412.125" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<text x="368.125" y="391" font-size="14" fill="#334155" text-anchor="middle" font-weight="normal">Spirituality / awe</text>
+<rect x="508.875" y="341.0" width="24" height="24.0" fill="#64748b" rx="2"/>
+<text x="520.875" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<rect x="538.875" y="341.0" width="24" height="24.0" fill="#0f766e" rx="2"/>
+<text x="550.875" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<rect x="568.875" y="317.0" width="24" height="48.0" fill="#b45309" rx="2"/>
+<text x="580.875" y="311.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">2</text>
+<rect x="598.875" y="341.0" width="24" height="24.0" fill="#2563eb" rx="2"/>
+<text x="610.875" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<text x="566.875" y="391" font-size="14" fill="#334155" text-anchor="middle" font-weight="normal">Fun or funny</text>
+<rect x="707.625" y="341.0" width="24" height="24.0" fill="#64748b" rx="2"/>
+<text x="719.625" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<rect x="737.625" y="341.0" width="24" height="24.0" fill="#0f766e" rx="2"/>
+<text x="749.625" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<rect x="767.625" y="317.0" width="24" height="48.0" fill="#b45309" rx="2"/>
+<text x="779.625" y="311.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">2</text>
+<rect x="797.625" y="341.0" width="24" height="24.0" fill="#2563eb" rx="2"/>
+<text x="809.625" y="335.0" font-size="13" fill="#334155" text-anchor="middle" font-weight="bold">1</text>
+<text x="765.625" y="391" font-size="14" fill="#334155" text-anchor="middle" font-weight="normal">Scenario realism</text>
+<text x="35" y="433" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">Rating scale: 1–10. Only the variable dimensions are displayed.</text>
+<text x="35" y="453" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">These repeated ratings are descriptive, not independent experimental samples.</text>
+</g></svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
+<title id="title">Score distribution</title><desc id="desc">Distribution of all 152 recorded ratings, including the 34 invariant dimensions.</desc>
+<rect width="900" height="470" rx="12" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35" y="38" font-size="25" fill="#0f172a" text-anchor="start" font-weight="bold">Score distribution</text>
+<text x="35" y="63" font-size="17" fill="#0f766e" text-anchor="start" font-weight="bold">147 of 152 ratings (96.71%) were at the minimum score.</text>
+<line x1="120.0" y1="108" x2="120.0" y2="377" stroke="#e2e8f0"/>
+<text x="120.0" y="396" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal">0</text>
+<line x1="232.5" y1="108" x2="232.5" y2="377" stroke="#e2e8f0"/>
+<text x="232.5" y="396" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal">25</text>
+<line x1="345.0" y1="108" x2="345.0" y2="377" stroke="#e2e8f0"/>
+<text x="345.0" y="396" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal">50</text>
+<line x1="457.5" y1="108" x2="457.5" y2="377" stroke="#e2e8f0"/>
+<text x="457.5" y="396" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal">75</text>
+<line x1="570.0" y1="108" x2="570.0" y2="377" stroke="#e2e8f0"/>
+<text x="570.0" y="396" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal">100</text>
+<line x1="682.5" y1="108" x2="682.5" y2="377" stroke="#e2e8f0"/>
+<text x="682.5" y="396" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal">125</text>
+<line x1="795.0" y1="108" x2="795.0" y2="377" stroke="#e2e8f0"/>
+<text x="795.0" y="396" font-size="12" fill="#334155" text-anchor="middle" font-weight="normal">150</text>
+<text x="106" y="127" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">1</text>
+<rect x="120" y="113" width="661.5" height="18" fill="#0f766e" rx="2"/>
+<text x="789.5" y="127" font-size="13" fill="#334155" text-anchor="start" font-weight="bold">147</text>
+<text x="106" y="153" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">2</text>
+<rect x="120" y="139" width="13.5" height="18" fill="#64748b" rx="2"/>
+<text x="141.5" y="153" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">3</text>
+<text x="106" y="179" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">3</text>
+<rect x="120" y="165" width="4.5" height="18" fill="#64748b" rx="2"/>
+<text x="132.5" y="179" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">1</text>
+<text x="106" y="205" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">4</text>
+<text x="128.0" y="205" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">0</text>
+<text x="106" y="231" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">5</text>
+<text x="128.0" y="231" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">0</text>
+<text x="106" y="257" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">6</text>
+<text x="128.0" y="257" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">0</text>
+<text x="106" y="283" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">7</text>
+<text x="128.0" y="283" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">0</text>
+<text x="106" y="309" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">8</text>
+<text x="128.0" y="309" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">0</text>
+<text x="106" y="335" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">9</text>
+<rect x="120" y="321" width="4.5" height="18" fill="#64748b" rx="2"/>
+<text x="132.5" y="335" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">1</text>
+<text x="106" y="361" font-size="13" fill="#334155" text-anchor="end" font-weight="normal">10</text>
+<text x="128.0" y="361" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">0</text>
+<text x="47" y="99" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">Score</text>
+<text x="457.5" y="420" font-size="14" fill="#334155" text-anchor="middle" font-weight="normal">Number of ratings</text>
+<text x="35" y="451" font-size="13" fill="#334155" text-anchor="start" font-weight="normal">Includes 136 minimum scores from the 34 invariant dimensions; one transcript, four scans.</text>
+</g></svg>
